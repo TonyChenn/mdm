@@ -52,15 +52,6 @@ Valine:
   avatar: retro
   placeholder: ヾﾉ≧∀≦)o来啊，快活啊!
 
-Gitalk:
-  enable: true
-  githubID: tonychenn
-  repo: blog.tonychenn.cn
-  ClientID: 9b72de255840a939dffc
-  ClientSecret: 9ad95d954f8f73a9caf2e79d533cb52d4d172d44
-  adminUser: tonychenn
-  proxy: https://proxy.cors.sh/https://github.com/login/oauth/access_token
-  # proxy: https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token  (被墙了)
 
 #  是否开启文章目录
 toc: false

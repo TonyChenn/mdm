@@ -27,7 +27,7 @@
 - 文章置顶及自定义置顶顺序
 - 视频文章卡片
 - 图片预览、懒加载与错误回退
-- Valine 或 Gitalk 评论
+- Valine 评论
 - 多平台分享与支付宝/微信打赏
 - 全局灰色模式、点击爱心特效
 - 百度自动推送与 Google AdSense 广告位
@@ -166,7 +166,7 @@ related_posts:
 
 ### 评论
 
-Valine 和 Gitalk 可以分别配置：
+Valine 可按以下方式配置。旧版 Gitalk 集成已停用，避免将 OAuth 客户端密钥写入静态页面。停用不会删除 GitHub Issues 中的已有评论。
 
 ```yaml
 Valine:
@@ -175,18 +175,7 @@ Valine:
   app_key: your-app-key
   avatar: retro
   placeholder: 欢迎留言
-
-Gitalk:
-  enable: false
-  githubID: your-github-name
-  repo: your-comments-repo
-  ClientID: your-client-id
-  ClientSecret: your-client-secret
-  adminUser: your-github-name
-  proxy: your-oauth-proxy
 ```
-
-如果只需要一种评论系统，请关闭另一种。Gitalk 的 OAuth 信息和代理地址必须替换为你自己的配置。
 
 ### 分享与打赏
 
